@@ -1,0 +1,353 @@
+{
+  "type": "translation_unit",
+  "value": null,
+  "children": [
+    {
+      "type": "function_definition",
+      "value": null,
+      "children": [
+        {
+          "type": "primitive_type",
+          "value": "int",
+          "children": []
+        },
+        {
+          "type": "function_declarator",
+          "value": null,
+          "children": [
+            {
+              "type": "identifier",
+              "value": "f",
+              "children": []
+            },
+            {
+              "type": "parameter_list",
+              "value": null,
+              "children": [
+                {
+                  "type": "(",
+                  "value": "(",
+                  "children": []
+                },
+                {
+                  "type": "parameter_declaration",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "primitive_type",
+                      "value": "int",
+                      "children": []
+                    },
+                    {
+                      "type": "identifier",
+                      "value": "x",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": ")",
+                  "value": ")",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "compound_statement",
+          "value": null,
+          "children": [
+            {
+              "type": "{",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "return_statement",
+              "value": null,
+              "children": [
+                {
+                  "type": "return",
+                  "value": "return",
+                  "children": []
+                },
+                {
+                  "type": "conditional_expression",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "parenthesized_expression",
+                      "value": null,
+                      "children": [
+                        {
+                          "type": "(",
+                          "value": "(",
+                          "children": []
+                        },
+                        {
+                          "type": "binary_expression",
+                          "value": null,
+                          "children": [
+                            {
+                              "type": "identifier",
+                              "value": "x",
+                              "children": []
+                            },
+                            {
+                              "type": "<=",
+                              "value": "<=",
+                              "children": []
+                            },
+                            {
+                              "type": "number_literal",
+                              "value": "1",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "type": ")",
+                          "value": ")",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "?",
+                      "value": "?",
+                      "children": []
+                    },
+                    {
+                      "type": "number_literal",
+                      "value": "1",
+                      "children": []
+                    },
+                    {
+                      "type": ":",
+                      "value": ":",
+                      "children": []
+                    },
+                    {
+                      "type": "binary_expression",
+                      "value": null,
+                      "children": [
+                        {
+                          "type": "identifier",
+                          "value": "x",
+                          "children": []
+                        },
+                        {
+                          "type": "*",
+                          "value": "*",
+                          "children": []
+                        },
+                        {
+                          "type": "call_expression",
+                          "value": null,
+                          "children": [
+                            {
+                              "type": "identifier",
+                              "value": "f",
+                              "children": []
+                            },
+                            {
+                              "type": "argument_list",
+                              "value": null,
+                              "children": [
+                                {
+                                  "type": "(",
+                                  "value": "(",
+                                  "children": []
+                                },
+                                {
+                                  "type": "binary_expression",
+                                  "value": null,
+                                  "children": [
+                                    {
+                                      "type": "identifier",
+                                      "value": "x",
+                                      "children": []
+                                    },
+                                    {
+                                      "type": "-",
+                                      "value": "-",
+                                      "children": []
+                                    },
+                                    {
+                                      "type": "number_literal",
+                                      "value": "1",
+                                      "children": []
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": ")",
+                                  "value": ")",
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": ";",
+                  "value": ";",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "}",
+              "value": "}",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "function_definition",
+      "value": null,
+      "children": [
+        {
+          "type": "primitive_type",
+          "value": "int",
+          "children": []
+        },
+        {
+          "type": "function_declarator",
+          "value": null,
+          "children": [
+            {
+              "type": "identifier",
+              "value": "main",
+              "children": []
+            },
+            {
+              "type": "parameter_list",
+              "value": null,
+              "children": [
+                {
+                  "type": "(",
+                  "value": "(",
+                  "children": []
+                },
+                {
+                  "type": ")",
+                  "value": ")",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "compound_statement",
+          "value": null,
+          "children": [
+            {
+              "type": "{",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "declaration",
+              "value": null,
+              "children": [
+                {
+                  "type": "primitive_type",
+                  "value": "int",
+                  "children": []
+                },
+                {
+                  "type": "init_declarator",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "identifier",
+                      "value": "r",
+                      "children": []
+                    },
+                    {
+                      "type": "=",
+                      "value": "=",
+                      "children": []
+                    },
+                    {
+                      "type": "call_expression",
+                      "value": null,
+                      "children": [
+                        {
+                          "type": "identifier",
+                          "value": "f",
+                          "children": []
+                        },
+                        {
+                          "type": "argument_list",
+                          "value": null,
+                          "children": [
+                            {
+                              "type": "(",
+                              "value": "(",
+                              "children": []
+                            },
+                            {
+                              "type": "number_literal",
+                              "value": "5",
+                              "children": []
+                            },
+                            {
+                              "type": ")",
+                              "value": ")",
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": ";",
+                  "value": ";",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "return_statement",
+              "value": null,
+              "children": [
+                {
+                  "type": "return",
+                  "value": "return",
+                  "children": []
+                },
+                {
+                  "type": "identifier",
+                  "value": "r",
+                  "children": []
+                },
+                {
+                  "type": ";",
+                  "value": ";",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "}",
+              "value": "}",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

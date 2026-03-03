@@ -1,0 +1,41 @@
+==================================================
+   AST GRAPH ANALYSIS REPORT
+   Input File: graph.json
+==================================================
+
+1. TOPOLOGICAL STRUCTURE
+------------------------
+Total Nodes:        71
+Total Edges:        70
+Graph Density:      0.0141
+Graph Type:         DAG (Directed Acyclic Graph) - Valid AST
+Tree Depth (Max):   8 layers
+Avg Node Depth:     4.42 layers
+
+2. COMPLEXITY METRICS
+------------------------
+Avg Degree:         1.97
+Max Branching Factor: 4
+Most Complex Node:  Node 11 ('compound_statement') has 4 children.
+
+3. SEMANTIC VOCABULARY
+------------------------
+Internal Nodes (Logic): 25
+Leaf Nodes (Data):      46 (64.8%)
+
+Node Type Distribution (Top 15):
+  - identifier                :  10 ( 14.1%)
+  - (                         :   5 (  7.0%)
+  - )                         :   5 (  7.0%)
+  - primitive_type            :   4 (  5.6%)
+  - number_literal            :   4 (  5.6%)
+  - ;                         :   4 (  5.6%)
+  - compound_statement        :   3 (  4.2%)
+  - {                         :   3 (  4.2%)
+  - binary_expression         :   3 (  4.2%)
+  - return_statement          :   3 (  4.2%)
+  - return                    :   3 (  4.2%)
+  - }                         :   3 (  4.2%)
+  - function_definition       :   2 (  2.8%)
+  - function_declarator       :   2 (  2.8%)
+  - parameter_list            :   2 (  2.8%)

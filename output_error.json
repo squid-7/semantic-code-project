@@ -1,0 +1,123 @@
+{
+  "type": "translation_unit",
+  "value": null,
+  "children": [
+    {
+      "type": "function_definition",
+      "value": null,
+      "children": [
+        {
+          "type": "primitive_type",
+          "value": "int",
+          "children": []
+        },
+        {
+          "type": "function_declarator",
+          "value": null,
+          "children": [
+            {
+              "type": "identifier",
+              "value": "main",
+              "children": []
+            },
+            {
+              "type": "parameter_list",
+              "value": null,
+              "children": [
+                {
+                  "type": "(",
+                  "value": "(",
+                  "children": []
+                },
+                {
+                  "type": ")",
+                  "value": ")",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "compound_statement",
+          "value": null,
+          "children": [
+            {
+              "type": "{",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "declaration",
+              "value": null,
+              "children": [
+                {
+                  "type": "primitive_type",
+                  "value": "int",
+                  "children": []
+                },
+                {
+                  "type": "init_declarator",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "identifier",
+                      "value": "x",
+                      "children": []
+                    },
+                    {
+                      "type": "=",
+                      "value": "=",
+                      "children": []
+                    },
+                    {
+                      "type": "number_literal",
+                      "value": "10",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "comment",
+                  "value": "// Missing semicolon here",
+                  "children": []
+                },
+                {
+                  "type": ";",
+                  "value": "",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "return_statement",
+              "value": null,
+              "children": [
+                {
+                  "type": "return",
+                  "value": "return",
+                  "children": []
+                },
+                {
+                  "type": "identifier",
+                  "value": "x",
+                  "children": []
+                },
+                {
+                  "type": ";",
+                  "value": ";",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "}",
+              "value": "}",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
