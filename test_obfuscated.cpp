@@ -1,1 +1,0 @@
-int f(int x){return(x<=1)?1:x*f(x-1);}int main(){int r=f(5);return r;}
